@@ -10,7 +10,7 @@ htmlhint:
 	htmlhint index.html api/index.html
 
 links:
-	sh scripts/lychee.sh --root-dir "$(CURDIR)" index.html api/index.html llms.txt llms-full.txt README.md
+	sh scripts/lychee.sh --root-dir "$(CURDIR)" index.html api/index.html index.md api/index.md llms.txt llms-full.txt README.md
 
 site-urls:
 	python3 scripts/check_site_urls.py
